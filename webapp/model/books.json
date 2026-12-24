@@ -1,0 +1,114 @@
+{
+  "books": [
+    {
+      "ID": "B001",
+      "Title": "Clean Code",
+      "Author": "Robert C. Martin",
+      "Genre": "Technology",
+      "PublishedDate": "2008-08-01",
+      "Copies": 4,
+      "ReferenceOnly": false,
+      "Status": "Available",
+      "Notes": ""
+    },
+    {
+      "ID": "B002",
+      "Title": "The Pragmatic Programmer",
+      "Author": "Andrew Hunt",
+      "Genre": "Technology",
+      "PublishedDate": "1999-10-20",
+      "Copies": 2,
+      "ReferenceOnly": false,
+      "Status": "Borrowed",
+      "Notes": "Due back next week"
+    },
+    {
+      "ID": "B003",
+      "Title": "Sapiens",
+      "Author": "Yuval Noah Harari",
+      "Genre": "History",
+      "PublishedDate": "2011-01-01",
+      "Copies": 3,
+      "ReferenceOnly": false,
+      "Status": "Available",
+      "Notes": ""
+    },
+    {
+      "ID": "B004",
+      "Title": "The Silk Roads",
+      "Author": "Peter Frankopan",
+      "Genre": "History",
+      "PublishedDate": "2015-08-27",
+      "Copies": 1,
+      "ReferenceOnly": true,
+      "Status": "Available",
+      "Notes": "Reading room only"
+    },
+    {
+      "ID": "B005",
+      "Title": "Atomic Habits",
+      "Author": "James Clear",
+      "Genre": "Self-help",
+      "PublishedDate": "2018-10-16",
+      "Copies": 5,
+      "ReferenceOnly": false,
+      "Status": "Borrowed",
+      "Notes": ""
+    },
+    {
+      "ID": "B006",
+      "Title": "Deep Work",
+      "Author": "Cal Newport",
+      "Genre": "Self-help",
+      "PublishedDate": "2016-01-05",
+      "Copies": 2,
+      "ReferenceOnly": false,
+      "Status": "Lost",
+      "Notes": "Reported missing in March"
+    },
+    {
+      "ID": "B007",
+      "Title": "A Brief History of Time",
+      "Author": "Stephen Hawking",
+      "Genre": "Science",
+      "PublishedDate": "1988-04-01",
+      "Copies": 2,
+      "ReferenceOnly": false,
+      "Status": "Available",
+      "Notes": ""
+    },
+    {
+      "ID": "B008",
+      "Title": "Cosmos",
+      "Author": "Carl Sagan",
+      "Genre": "Science",
+      "PublishedDate": "1980-01-01",
+      "Copies": 1,
+      "ReferenceOnly": true,
+      "Status": "Available",
+      "Notes": ""
+    },
+    {
+      "ID": "B009",
+      "Title": "The Alchemist",
+      "Author": "Paulo Coelho",
+      "Genre": "Fiction",
+      "PublishedDate": "1988-01-01",
+      "Copies": 6,
+      "ReferenceOnly": false,
+      "Status": "Borrowed",
+      "Notes": ""
+    },
+    {
+      "ID": "B010",
+      "Title": "To Kill a Mockingbird",
+      "Author": "Harper Lee",
+      "Genre": "Fiction",
+      "PublishedDate": "1960-07-11",
+      "Copies": 3,
+      "ReferenceOnly": false,
+      "Status": "Available",
+      "Notes": ""
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Dialog
+        id="addBookDialog"
+        title="Add New Book"
+        contentWidth="35rem"
+        contentHeight="auto"
+        resizable="true"
+        draggable="true">
+
+        <content>
+            <VBox id="_IDGenVBox" class="sapUiMediumMargin" gap="0.5rem">
+
+                <Label id="_IDGenLabel" text="Book Title" required="true" />
+                <Input
+                    id="bookTitle"
+                    placeholder="Enter book title" />
+
+                <Label id="_IDGenLabel1" text="Author" required="true" />
+                <Input
+                    id="bookAuthor"
+                    placeholder="Enter author name" />
+
+                <Label id="_IDGenLabel2" text="Genre" />
+
+                <Select
+                    id="bookGenre"
+                    width="100%"
+                    selectedKey="">
+
+                    <core:Item id="_IDGenItem4" key="Technology" text="Technology" />
+                    <core:Item id="_IDGenItem5" key="History" text="History" />
+                    <core:Item id="_IDGenItem6" key="Self-help" text="Self-help" />
+                    <core:Item id="_IDGenItem7" key="Science" text="Science" />
+                    <core:Item id="_IDGenItem8" key="Fiction" text="Fiction" />
+
+                </Select>
+
+                <Label id="_IDGenLabel3" text="Published Date" />
+                <DatePicker
+                    id="bookPublishedDate"
+                    valueFormat="yyyy-MM-dd"
+                    displayFormat="yyyy-MM-dd"
+                    placeholder="Select publication date" />
+
+                <Label id="_IDGenLabel4" text="Copies" />
+                <StepInput
+                    id="bookCopies"
+                    value="1"
+                    min="0"
+                    step="1"
+                    width="100%" />
+
+                <Label id="_IDGenLabel5" text="Status" />
+                <Select id="bookStatus" selectedKey="Available">
+                    <core:Item id="_IDGenItem" key="Available" text="Available" />
+                    <core:Item id="_IDGenItem1" key="Borrowed" text="Borrowed" />
+                    <core:Item id="_IDGenItem2" key="Lost" text="Lost" />
+                </Select>
+
+                <Label id="_IDGenLabel6" text="Reference Only" />
+                <CheckBox
+                    id="bookReferenceOnly"
+                    text="Reading room only" />
+
+                <Label id="_IDGenLabel7" text="Notes" />
+                <TextArea
+                    id="bookNotes"
+                    rows="3"
+                    placeholder="Enter notes"
+                    width="100%" />
+
+            </VBox>
+        </content>
+
+        <beginButton>
+            <Button id="_IDGenButton2"
+                text="Save"
+                type="Emphasized"
+                press=".onSaveBook" />
+        </beginButton>
+
+        <endButton>
+            <Button id="_IDGenButton3"
+                text="Cancel"
+                press=".onCloseAddBook" />
+        </endButton>
+
+    </Dialog>
+
+</core:FragmentDefinition>

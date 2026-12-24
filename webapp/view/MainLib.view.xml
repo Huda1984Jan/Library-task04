@@ -1,0 +1,170 @@
+<mvc:View controllerName="com.huda.library.controller.MainLib"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}" class="sapUiContentPadding">
+        <content>
+            <!-- add panel - recently added -->
+            <Panel
+                id="recentlyAddedPanel"
+                headerText="Recently Added in this Session"
+                expandable="true"
+                expanded="true"
+                width="100%">
+
+                <content>
+                    <Table
+                        id="recentlyAddedTable"
+                        width="100%"
+                        fixedLayout="false"
+                        items="{books>/recentlyAdded}"
+                        noDataText="No books added in this session yet">
+
+                        <columns>
+                            <Column id="_IDGenColumn" width="5rem">
+                                <Text id="_IDGenText14" text="ID" />
+                            </Column>
+
+                            <Column id="_IDGenColumn9" width="10rem">
+                                <Text id="_IDGenText17" text="Title" />
+                            </Column>
+
+                            <Column id="_IDGenColumn10" width="10rem">
+                                <Text id="_IDGenText18" text="Author" />
+                            </Column>
+
+                            <Column id="_IDGenColumn11" width="10rem">
+                                <Text id="_IDGenText19" text="Genre" />
+                            </Column>
+
+                            <Column id="_IDGenColumn12" width="10rem">
+                                <Text id="_IDGenText20" text="Published Date" />
+                            </Column>
+
+                            <Column id="_IDGenColumn13" width="10rem">
+                                <Text id="_IDGenText21" text="Copies" />
+                            </Column>
+
+                            <Column id="_IDGenColumn14" width="10rem">
+                                <Text id="_IDGenText22" text="Status" />
+                            </Column>
+                        </columns>
+
+                        <items>
+                            <ColumnListItem id="_IDGenColumnListItem2">
+                                <cells>
+                                    <Text id="_IDGenText23" text="{books>ID}" />
+                                    <Text id="_IDGenText24" text="{books>Title}" />
+                                    <Text id="_IDGenText25" text="{books>Author}" />
+                                    <Text id="_IDGenText26" text="{books>Genre}" />
+                                    <Text id="_IDGenText27" text="{books>PublishedDate}" />
+                                    <Text id="_IDGenText28" text="{books>Copies}" />
+                                    <Text id="_IDGenText29" text="{books>Status}" />
+                                </cells>
+                            </ColumnListItem>
+                        </items>
+
+                    </Table>
+                </content>
+            </Panel>
+            <!--Book
+            Table-->
+            <Table
+                id="_IDGenTable"
+                width="100%"
+                fixedLayout="false"
+                items="{books>/books}"
+                mode="MultiSelect"
+                selectionChange=".onSelectionChange">
+
+                <headerToolbar>
+                    <Toolbar id="_IDGenToolbar1">
+                        <Title id="_IDGenTitle" text="Books" />
+                        <ToolbarSpacer id="_IDGenToolbarSpacer" />
+
+                        <SearchField id="_IDGenSearchField"
+                            width="15rem"
+                            placeholder="Search by title"
+                            liveChange=".onSearchBooks" />
+                        <!-- Add Book -->
+                        <Button id="_IDGenButton"
+                            text="Add Book"
+                            icon="sap-icon://add"
+                            type="Emphasized"
+                            press=".onOpenAddBook" />
+                        <!-- Edit Book -->
+                        <Button id="btnEditBook"
+                            text="Edit "
+                            icon="sap-icon://edit"
+                            type="Emphasized"
+                            press=".onOpenEditBook" />
+                        <!-- Delete Book -->
+                        <Button id="btnDeleteBook"
+                            text="Delete"
+                            icon="sap-icon://delete"
+                            type="Emphasized"
+                            press=".onDeleteSelected" />
+                    </Toolbar>
+                </headerToolbar>
+
+                <columns>
+
+                    <Column id="_IDGenColumn1" width="5rem">
+                        <Text id="_IDGenText" text="ID" />
+                    </Column>
+
+                    <Column id="_IDGenColumn2" width="10rem">
+                        <Text id="_IDGenText1" text="Title" />
+                    </Column>
+
+                    <Column id="_IDGenColumn3" width="10rem">
+                        <Text id="_IDGenText2" text="Author" />
+                    </Column>
+
+                    <Column id="_IDGenColumn7" width="10rem">
+                        <Text id="_IDGenText12" text="Published" />
+                    </Column>
+
+                    <Column id="_IDGenColumn8" width="10rem">
+                        <Text id="_IDGenText13" text="Borrowing" />
+                    </Column>
+
+                    <Column id="_IDGenColumn4" width="10rem">
+                        <Text id="_IDGenText3" text="Genre" />
+                    </Column>
+
+                    <Column id="_IDGenColumn5" width="10rem">
+                        <Text id="_IDGenText4" text="Copies" />
+                    </Column>
+
+                    <Column id="_IDGenColumn6" width="10rem">
+                        <Text id="_IDGenText5" text="Status" />
+                    </Column>
+
+                </columns>
+                <items>
+                    <ColumnListItem id="_IDGenColumnListItem1">
+                        <cells>
+                            <Text id="_IDGenText6" text="{books>ID}" />
+                            <Text id="_IDGenText7" text="{books>Title}" />
+                            <Text id="_IDGenText8" text="{books>Author}" />
+                            <Text id="_IDGenText15" text="{books>PublishedDate}" />
+                            <Text id="_IDGenText16"
+                                text="{= ${books>ReferenceOnly} ? 'Reading room only' : 'Can be borrowed' }" />
+                            <Text id="_IDGenText9" text="{books>Genre}" />
+                            <Text id="_IDGenText10" text="{books>Copies}" />
+                            <!--Text
+                            id="_IDGenText11" text="{books>Status}" /-->
+                            <ObjectStatus id="_IDGenObjectStatus"
+                                text="{books>Status}"
+                                state="{
+                                        path: 'books>Status',
+                                        formatter: '.formatter.formatStatusState'
+                                        }"
+                            />
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </content>
+    </Page>
+</mvc:View>
